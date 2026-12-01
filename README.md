@@ -4,13 +4,10 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=houckm&label=Profile%20views&color=0e75b6&style=flat)
 
 ## 🚀 About Me
-I'm a passionate Linux/Cybersecurity Engineer with expertise in building and maintaining scalable infrastructure. I specialize in automation, containerization, and security-focused system administration. Currently focused on cloud-native technologies and infrastructure as code.
+
 
 ## 🔭 Current Focus
-- Building robust CI/CD pipelines
-- Implementing infrastructure as code with Terraform
-- Enhancing container orchestration with Kubernetes
-- Automating security compliance and monitoring
+
 
 ## 💻 Technical Skills
 
@@ -23,7 +20,7 @@ I'm a passionate Linux/Cybersecurity Engineer with expertise in building and mai
 ### Languages & Scripting
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
 
 ### DevOps & Automation
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -37,9 +34,6 @@ I'm a passionate Linux/Cybersecurity Engineer with expertise in building and mai
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-
-### Cloud Platforms
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 ## 📊 GitHub Stats
 
@@ -55,10 +49,5 @@ I'm a passionate Linux/Cybersecurity Engineer with expertise in building and mai
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/houckm)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/houckm)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hhouck@pm.me)
-
-## 🌱 Currently Learning
-- Advanced Kubernetes patterns
-- Cloud security best practices
-- Infrastructure as Code optimization
 
 ---
